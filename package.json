@@ -1,0 +1,53 @@
+{
+    "name": "javastro",
+    "version": "1.0.0",
+    "description": "Javastro — Sidereal astrology calculation engine for the browser. Natal charts, transits, synastry, aspects, and compatibility scoring. Fagan-Bradley sidereal zodiac, native Placidus houses, Swiss Ephemeris WASM. Zero dependencies.",
+    "type": "module",
+    "main": "src/index.js",
+    "module": "src/index.js",
+    "exports": {
+        ".": "./src/index.js",
+        "./engine": "./src/astro-engine.js",
+        "./bridge": "./src/swisseph-bridge.js",
+        "./houses": "./src/sidereal-houses.js"
+    },
+    "files": [
+        "src/",
+        "demo/",
+        "README.md",
+        "LICENSE"
+    ],
+    "scripts": {
+        "demo": "npx serve . -p 8080",
+        "serve": "npx serve . -p 8080"
+    },
+    "keywords": [
+        "javastro",
+        "astrology",
+        "sidereal",
+        "fagan-bradley",
+        "swiss-ephemeris",
+        "natal-chart",
+        "synastry",
+        "horoscope",
+        "wasm",
+        "webassembly",
+        "zodiac",
+        "ephemeris",
+        "placidus"
+    ],
+    "author": "Antigravity Projects",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/antigravity-projects/javastro"
+    },
+    "homepage": "https://github.com/antigravity-projects/javastro#readme",
+    "bugs": {
+        "url": "https://github.com/antigravity-projects/javastro/issues"
+    },
+    "engines": {
+        "node": ">=14.0.0"
+    },
+    "browser": "src/index.js"
+}
